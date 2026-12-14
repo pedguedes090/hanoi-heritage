@@ -383,8 +383,11 @@ body.is-fullbleed .chapters {
 .hero__scrim {
   position: absolute;
   inset: 0;
+  /* Two scrims, only where type sits: a bottom bookend for the headline block
+     and a left wash for the eyebrow, so a bright wall cannot swallow it. */
   background:
-    linear-gradient(to top, rgba(14, 12, 9, 0.86) 0%, rgba(14, 12, 9, 0.34) 38%, rgba(14, 12, 9, 0.12) 62%, rgba(14, 12, 9, 0.4) 100%);
+    linear-gradient(to right, rgba(14, 12, 9, 0.62) 0%, rgba(14, 12, 9, 0.28) 42%, rgba(14, 12, 9, 0) 68%),
+    linear-gradient(to top, rgba(14, 12, 9, 0.88) 0%, rgba(14, 12, 9, 0.52) 34%, rgba(14, 12, 9, 0.2) 58%, rgba(14, 12, 9, 0.34) 100%);
 }
 .hero__grain {
   position: absolute;
