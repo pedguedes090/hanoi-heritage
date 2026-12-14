@@ -368,6 +368,10 @@ body.is-fullbleed .chapters {
   z-index: -1;
   overflow: clip;
 }
+.hero__media picture {
+  position: absolute;
+  inset: 0;
+}
 .hero__video,
 .hero__still {
   position: absolute;
@@ -377,8 +381,14 @@ body.is-fullbleed .chapters {
   object-fit: cover;
   will-change: transform;
 }
-.hero__still {
-  display: none;
+/* The still paints first and stays put; the film fades over it once it can play. */
+.hero__video {
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+.hero__video.is-live {
+  opacity: 1;
 }
 .hero__scrim {
   position: absolute;
@@ -1224,9 +1234,6 @@ body.is-fullbleed .chapters {
   }
   .hero__video {
     display: none;
-  }
-  .hero__still {
-    display: block;
   }
   .taste__track {
     transform: none !important;

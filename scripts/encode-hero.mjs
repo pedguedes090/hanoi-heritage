@@ -17,5 +17,8 @@ for (const job of jobs) {
 }
 
 // The poster must be a frame of the film, so the first paint matches the first second.
-await run('ffmpeg', ['-v', 'error', '-y', '-ss', '1.5', '-i', SRC, '-frames:v', '1', '-vf', `scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,${GRADE}`, '-q:v', '4', 'public/assets/hero-poster.jpg']);
+const still = `scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,${GRADE}`;
+await run('ffmpeg', ['-v', 'error', '-y', '-ss', '1.5', '-i', SRC, '-frames:v', '1', '-vf', still, '-q:v', '4', 'public/assets/hero-poster.jpg']);
 console.log('wrote public/assets/hero-poster.jpg');
+await run('ffmpeg', ['-v', 'error', '-y', '-ss', '1.5', '-i', SRC, '-frames:v', '1', '-vf', still, '-c:v', 'libwebp', '-quality', '72', '-compression_level', '6', 'public/assets/hero-poster.webp']);
+console.log('wrote public/assets/hero-poster.webp');

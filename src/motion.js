@@ -53,6 +53,22 @@ function hero() {
       ease: 'power2.out',
     }, '-=1.1');
 
+  // The film is not part of first paint: the still is painted, and the clip is
+  // fetched once the page is interactive, then cross-faded when it can play.
+  const video = document.querySelector('.hero__video');
+  if (video) {
+    video.addEventListener('playing', () => video.classList.add('is-live'), { once: true });
+    const start = () => {
+      video.preload = 'auto';
+      video.load();
+      const attempt = video.play();
+      if (attempt) attempt.catch(() => {});
+    };
+    const later = window.requestIdleCallback || ((fn) => setTimeout(fn, 250));
+    if (document.readyState === 'complete') later(start);
+    else window.addEventListener('load', () => later(start), { once: true });
+  }
+
   const media = document.querySelectorAll('.hero__video, .hero__still');
   gsap.to(media, {
     scale: 1.16,
@@ -374,17 +390,29 @@ function chapters() {
 
 export function initMotion() {
   smoothScroll();
-  hero();
-  heritage();
-  taste();
-  craft();
-  journey();
-  experiences();
-  invitation();
+  hero(); // the entrance must exist before first paint settles
   chapters();
 
-  ScrollTrigger.refresh();
+  // Everything below the fold is set up after the browser has painted, in two
+  // chunks: one 250ms task that builds forty triggers at once is a dropped frame
+  // storm, and it was measured as the page's largest long task.
+  const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 1));
+  idle(() => {
+    heritage();
+    taste();
+    craft();
+  });
+  idle(() => {
+    journey();
+    experiences();
+    invitation();
+    ScrollTrigger.refresh();
+  });
 
-  reduced.addEventListener('change', () => window.location.reload());
-  window.addEventListener('load', () => ScrollTrigger.refresh());
+  reduced.addEventListener('change', () => location.reload());
+
+  // A font swap moves every measured start, so refresh once when fonts settle.
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => ScrollTrigger.refresh());
+  }
 }
