@@ -52,13 +52,16 @@
       <!-- 01 · HERO -->
       <section class="hero" id="hero" data-scene="hero">
         <div class="hero__media">
-          <video class="hero__video" autoplay muted loop playsinline preload="none">
+          <video class="hero__video" muted loop playsinline preload="none">
             <source src="/assets/hero.webm" type="video/webm" />
             <source src="/assets/hero.mp4" type="video/mp4" />
           </video>
           <picture>
-            <source type="image/webp" srcset="/assets/hero-poster.webp" />
+            <source type="image/webp" srcset="/assets/hero-poster-900.webp 900w, /assets/hero-poster-1600.webp 1600w" sizes="100vw" />
+            <picture>
+            <source type="image/webp" srcset="/assets/hero-poster-900.webp 900w, /assets/hero-poster-1600.webp 1600w" sizes="100vw" />
             <img class="hero__still" src="/assets/hero-poster.jpg" alt="" aria-hidden="true" fetchpriority="high" />
+          </picture>
           </picture>
           <div class="hero__scrim"></div>
           <div class="hero__grain" aria-hidden="true"></div>
@@ -108,7 +111,10 @@
 
           <figure class="heritage__figure">
             <div class="heritage__frame">
-              <img data-asset="heritage-street" src="/assets/heritage-street.jpg" alt="Phố cổ Hà Nội với những ô cửa và ban công cũ" loading="lazy" />
+              <picture>
+            <source type="image/webp" srcset="/assets/heritage-street-900.webp 900w, /assets/heritage-street-1200.webp 1200w" sizes="(min-width: 1100px) 46vw, 100vw" />
+            <img data-asset="heritage-street" src="/assets/heritage-street.jpg" alt="Mặt tiền Nhà thờ Lớn Hà Nội, hai tháp chuông xám" loading="lazy" />
+          </picture>
             </div>
             <figcaption>
               <span data-vi="Nhà thờ Lớn, phố Nhà Chung" data-en="St Joseph's Cathedral, Nha Chung">Nhà thờ Lớn, phố Nhà Chung</span>
@@ -134,7 +140,10 @@
         <div class="taste__viewport">
           <div class="taste__track">
             <article class="dish">
-              <div class="dish__media"><img data-asset="dish-pho" src="/assets/dish-pho.jpg" alt="Bát phở bò nóng với hành và rau thơm" loading="lazy" /></div>
+              <div class="dish__media"><picture>
+            <source type="image/webp" srcset="/assets/dish-pho-900.webp 900w, /assets/dish-pho-1200.webp 1200w" sizes="(min-width: 760px) 22vw, 80vw" />
+            <img data-asset="dish-pho" src="/assets/dish-pho.jpg" alt="Bát phở bò nóng với hành và rau thơm" loading="lazy" />
+          </picture></div>
               <div class="dish__body">
                 <span class="label label--brass" data-vi="Món nước" data-en="Broth">Món nước</span>
                 <h3 data-vi="Phở bò" data-en="Beef pho">Phở bò</h3>
@@ -147,7 +156,10 @@
             </article>
 
             <article class="dish">
-              <div class="dish__media"><img data-asset="dish-buncha" src="/assets/dish-buncha.jpg" alt="Bún chả với thịt nướng và bát nước chấm" loading="lazy" /></div>
+              <div class="dish__media"><picture>
+            <source type="image/webp" srcset="/assets/dish-buncha-900.webp 900w, /assets/dish-buncha-1200.webp 1200w" sizes="(min-width: 760px) 22vw, 80vw" />
+            <img data-asset="dish-buncha" src="/assets/dish-buncha.jpg" alt="Bún chả với thịt nướng và bát nước chấm" loading="lazy" />
+          </picture></div>
               <div class="dish__body">
                 <span class="label label--brass" data-vi="Món nướng" data-en="Grilled">Món nướng</span>
                 <h3 data-vi="Bún chả" data-en="Bun cha">Bún chả</h3>
@@ -159,7 +171,10 @@
             </article>
 
             <article class="dish">
-              <div class="dish__media"><img data-asset="dish-eggcoffee" src="/assets/dish-eggcoffee.jpg" alt="Cốc cà phê trứng với lớp kem trứng vàng" loading="lazy" /></div>
+              <div class="dish__media"><picture>
+            <source type="image/webp" srcset="/assets/dish-eggcoffee-900.webp 900w, /assets/dish-eggcoffee-1200.webp 1200w" sizes="(min-width: 760px) 22vw, 80vw" />
+            <img data-asset="dish-eggcoffee" src="/assets/dish-eggcoffee.jpg" alt="Cốc cà phê trứng với lớp kem trứng vàng" loading="lazy" />
+          </picture></div>
               <div class="dish__body">
                 <span class="label label--brass" data-vi="Đồ uống" data-en="Drink">Đồ uống</span>
                 <h3 data-vi="Cà phê trứng" data-en="Egg coffee">Cà phê trứng</h3>
@@ -172,7 +187,10 @@
             </article>
 
             <article class="dish">
-              <div class="dish__media"><img data-asset="dish-chaca" src="/assets/dish-chaca.jpg" alt="Chả cá với thì là và mắm tôm" loading="lazy" /></div>
+              <div class="dish__media"><picture>
+            <source type="image/webp" srcset="/assets/dish-chaca-900.webp 900w, /assets/dish-chaca-1200.webp 1200w" sizes="(min-width: 760px) 22vw, 80vw" />
+            <img data-asset="dish-chaca" src="/assets/dish-chaca.jpg" alt="Chả cá với thì là và mắm tôm" loading="lazy" />
+          </picture></div>
               <div class="dish__body">
                 <span class="label label--brass" data-vi="Món rán" data-en="Pan-fried">Món rán</span>
                 <h3 data-vi="Chả cá Lã Vọng" data-en="La Vong fish">Chả cá Lã Vọng</h3>
@@ -184,7 +202,10 @@
             </article>
 
             <article class="dish">
-              <div class="dish__media"><img data-asset="dish-bunrieu" src="/assets/dish-bunrieu.jpg" alt="Bát bún riêu với cà chua, đậu phụ và rau sống" loading="lazy" /></div>
+              <div class="dish__media"><picture>
+            <source type="image/webp" srcset="/assets/dish-bunrieu-900.webp 900w, /assets/dish-bunrieu-1200.webp 1200w" sizes="(min-width: 760px) 22vw, 80vw" />
+            <img data-asset="dish-bunrieu" src="/assets/dish-bunrieu.jpg" alt="Bát bún riêu với cà chua, đậu phụ và rau sống" loading="lazy" />
+          </picture></div>
               <div class="dish__body">
                 <span class="label label--brass" data-vi="Bún &amp; canh" data-en="Noodle soup">Bún &amp; canh</span>
                 <h3 data-vi="Bún riêu" data-en="Crab noodle soup">Bún riêu</h3>
@@ -211,7 +232,10 @@
 
         <div class="craft__stack">
           <article class="craft__card" data-card="1">
-            <div class="craft__img"><img data-asset="craft-incense" src="/assets/craft-incense.jpg" alt="Những bó hương đỏ phơi ở làng Quảng Phú Cầu" loading="lazy" /></div>
+            <div class="craft__img"><picture>
+            <source type="image/webp" srcset="/assets/craft-incense-900.webp 900w, /assets/craft-incense-1600.webp 1600w" sizes="(min-width: 1100px) 55vw, 100vw" />
+            <img data-asset="craft-incense" src="/assets/craft-incense.jpg" alt="Những bó hương đỏ phơi ở làng Quảng Phú Cầu" loading="lazy" />
+          </picture></div>
             <div class="craft__copy">
               <span class="label label--brass" data-vi="Làng hương · Ứng Hòa" data-en="Incense village · Ung Hoa">Làng hương · Ứng Hòa</span>
               <h3 data-vi="Quảng Phú Cầu" data-en="Quang Phu Cau">Quảng Phú Cầu</h3>
@@ -223,7 +247,10 @@
           </article>
 
           <article class="craft__card" data-card="2">
-            <div class="craft__img"><img data-asset="craft-ceramic" src="/assets/craft-ceramic.jpg" alt="Gốm Bát Tràng đang được nặn trên bàn xoay" loading="lazy" /></div>
+            <div class="craft__img"><picture>
+            <source type="image/webp" srcset="/assets/craft-ceramic-900.webp 900w, /assets/craft-ceramic-1600.webp 1600w" sizes="(min-width: 1100px) 55vw, 100vw" />
+            <img data-asset="craft-ceramic" src="/assets/craft-ceramic.jpg" alt="Gốm Bát Tràng đang được nặn trên bàn xoay" loading="lazy" />
+          </picture></div>
             <div class="craft__copy">
               <span class="label label--brass" data-vi="Làng gốm · Gia Lâm" data-en="Ceramic village · Gia Lam">Làng gốm · Gia Lâm</span>
               <h3 data-vi="Bát Tràng" data-en="Bat Trang">Bát Tràng</h3>
@@ -235,7 +262,10 @@
           </article>
 
           <article class="craft__card" data-card="3">
-            <div class="craft__img"><img data-asset="craft-dongho" src="/assets/craft-dongho.jpg" alt="Nghệ nhân in tranh Đông Hồ bằng ván khắc gỗ" loading="lazy" /></div>
+            <div class="craft__img"><picture>
+            <source type="image/webp" srcset="/assets/craft-dongho-900.webp 900w, /assets/craft-dongho-1600.webp 1600w" sizes="(min-width: 1100px) 55vw, 100vw" />
+            <img data-asset="craft-dongho" src="/assets/craft-dongho.jpg" alt="Nghệ nhân in tranh Đông Hồ bằng ván khắc gỗ" loading="lazy" />
+          </picture></div>
             <div class="craft__copy">
               <span class="label label--brass" data-vi="Làng tranh · Thuận Thành" data-en="Folk print village · Thuan Thanh">Làng tranh · Thuận Thành</span>
               <h3 data-vi="Tranh Đông Hồ" data-en="Dong Ho prints">Tranh Đông Hồ</h3>
@@ -332,7 +362,10 @@
                 <p data-vi="Sương còn trên mặt nước, người tập thể dục thành từng vòng quanh Tháp Rùa. Đây là lúc Hà Nội yên nhất trong ngày.">
                   Sương còn trên mặt nước, người tập thể dục thành từng vòng quanh Tháp Rùa. Đây là lúc Hà Nội yên nhất trong ngày.
                 </p>
-                <figure><img data-asset="journey-lake" src="/assets/journey-lake.jpg" alt="Hồ Gươm buổi sớm" loading="lazy" /></figure>
+                <figure><picture>
+            <source type="image/webp" srcset="/assets/journey-lake-900.webp 900w, /assets/journey-lake-1600.webp 1600w" sizes="(min-width: 1100px) 48vw, 100vw" />
+            <img data-asset="journey-lake" src="/assets/journey-lake.jpg" alt="Hồ Gươm buổi sớm" loading="lazy" />
+          </picture></figure>
               </div>
             </li>
             <li class="stop" data-stop="2">
@@ -342,7 +375,10 @@
                 <p data-vi="Chợ bán buôn từ bốn giờ sáng. Sau đó là bát bánh cuốn nóng ở một hàng không có biển hiệu, chỉ có hàng người đứng chờ.">
                   Chợ bán buôn từ bốn giờ sáng. Sau đó là bát bánh cuốn nóng ở một hàng không có biển hiệu, chỉ có hàng người đứng chờ.
                 </p>
-                <figure><img data-asset="journey-market" src="/assets/journey-market.jpg" alt="Chợ Đồng Xuân" loading="lazy" /></figure>
+                <figure><picture>
+            <source type="image/webp" srcset="/assets/journey-market-900.webp 900w, /assets/journey-market-1600.webp 1600w" sizes="(min-width: 1100px) 48vw, 100vw" />
+            <img data-asset="journey-market" src="/assets/journey-market.jpg" alt="Chợ Đồng Xuân" loading="lazy" />
+          </picture></figure>
               </div>
             </li>
             <li class="stop" data-stop="3">
@@ -353,7 +389,10 @@
                   Trường đại học đầu tiên của Việt Nam, lập năm 1076. Bia tiến sĩ đặt trên lưng rùa đá, khắc tên những người đã học ở
                   đây chín trăm năm trước.
                 </p>
-                <figure><img data-asset="journey-temple" src="/assets/journey-temple.jpg" alt="Văn Miếu" loading="lazy" /></figure>
+                <figure><picture>
+            <source type="image/webp" srcset="/assets/journey-temple-900.webp 900w, /assets/journey-temple-1600.webp 1600w" sizes="(min-width: 1100px) 48vw, 100vw" />
+            <img data-asset="journey-temple" src="/assets/journey-temple.jpg" alt="Văn Miếu" loading="lazy" />
+          </picture></figure>
               </div>
             </li>
             <li class="stop" data-stop="4">
@@ -364,7 +403,10 @@
                   Qua cầu Chương Dương, theo đê sông Hồng. Buổi chiều trong xưởng gốm mát hơn ngoài phố, và người thợ có thể chỉ cho
                   bạn cách nặn trong mười phút.
                 </p>
-                <figure><img data-asset="journey-ceramic" src="/assets/journey-ceramic.jpg" alt="Xưởng gốm Bát Tràng" loading="lazy" /></figure>
+                <figure><picture>
+            <source type="image/webp" srcset="/assets/journey-ceramic-900.webp 900w, /assets/journey-ceramic-1600.webp 1600w" sizes="(min-width: 1100px) 48vw, 100vw" />
+            <img data-asset="journey-ceramic" src="/assets/journey-ceramic.jpg" alt="Những hàng ấm gốm trắng đang phơi trong xưởng Bát Tràng" loading="lazy" />
+          </picture></figure>
               </div>
             </li>
             <li class="stop" data-stop="5">
@@ -374,7 +416,10 @@
                 <p data-vi="Mặt hồ đủ rộng để hoàng hôn kéo dài. Cá quẫy, thuyền nhỏ, và một hàng cà phê trên tầng hai nhìn xuống nước.">
                   Mặt hồ đủ rộng để hoàng hôn kéo dài. Cá quẫy, thuyền nhỏ, và một hàng cà phê trên tầng hai nhìn xuống nước.
                 </p>
-                <figure><img data-asset="journey-sunset" src="/assets/journey-sunset.jpg" alt="Hồ Tây lúc hoàng hôn" loading="lazy" /></figure>
+                <figure><picture>
+            <source type="image/webp" srcset="/assets/journey-sunset-900.webp 900w, /assets/journey-sunset-1600.webp 1600w" sizes="(min-width: 1100px) 48vw, 100vw" />
+            <img data-asset="journey-sunset" src="/assets/journey-sunset.jpg" alt="Hồ Tây lúc hoàng hôn" loading="lazy" />
+          </picture></figure>
               </div>
             </li>
           </ol>
@@ -389,7 +434,10 @@
 
         <div class="tours">
           <article class="tour" tabindex="0">
-            <div class="tour__media"><img data-asset="tour-dawn" src="/assets/tour-dawn.jpg" alt="Phố cổ lúc bình minh" loading="lazy" /></div>
+            <div class="tour__media"><picture>
+            <source type="image/webp" srcset="/assets/tour-dawn-900.webp 900w, /assets/tour-dawn-1200.webp 1200w" sizes="(min-width: 760px) 25vw, 100vw" />
+            <img data-asset="tour-dawn" src="/assets/tour-dawn.jpg" alt="Quán cà phê cũ với cửa sổ khung thép nhìn ra phố nhiều cây" loading="lazy" />
+          </picture></div>
             <div class="tour__info">
               <span class="label label--brass" data-vi="3 giờ · nhóm tối đa 6" data-en="3 hours · max 6 people">3 giờ · nhóm tối đa 6</span>
               <h3 data-vi="Phố cổ lúc bình minh" data-en="Old Quarter at dawn">Phố cổ lúc bình minh</h3>
@@ -401,7 +449,10 @@
           </article>
 
           <article class="tour" tabindex="0">
-            <div class="tour__media"><img data-asset="tour-food" src="/assets/tour-food.jpg" alt="Quán ăn đêm ở phố cổ" loading="lazy" /></div>
+            <div class="tour__media"><picture>
+            <source type="image/webp" srcset="/assets/tour-food-900.webp 900w, /assets/tour-food-1200.webp 1200w" sizes="(min-width: 760px) 25vw, 100vw" />
+            <img data-asset="tour-food" src="/assets/tour-food.jpg" alt="Quán ăn đêm ở phố cổ" loading="lazy" />
+          </picture></div>
             <div class="tour__info">
               <span class="label label--brass" data-vi="4 giờ · nhóm tối đa 8" data-en="4 hours · max 8 people">4 giờ · nhóm tối đa 8</span>
               <h3 data-vi="Ăn đêm phố cổ" data-en="Night eating in the Old Quarter">Ăn đêm phố cổ</h3>
@@ -413,7 +464,10 @@
           </article>
 
           <article class="tour" tabindex="0">
-            <div class="tour__media"><img data-asset="tour-craft" src="/assets/tour-craft.jpg" alt="Làng hương Quảng Phú Cầu" loading="lazy" /></div>
+            <div class="tour__media"><picture>
+            <source type="image/webp" srcset="/assets/tour-craft-900.webp 900w, /assets/tour-craft-1200.webp 1200w" sizes="(min-width: 760px) 25vw, 100vw" />
+            <img data-asset="tour-craft" src="/assets/tour-craft.jpg" alt="Làng hương Quảng Phú Cầu" loading="lazy" />
+          </picture></div>
             <div class="tour__info">
               <span class="label label--brass" data-vi="8 giờ · xe riêng" data-en="8 hours · private car">8 giờ · xe riêng</span>
               <h3 data-vi="Hai làng nghề trong một ngày" data-en="Two craft villages in a day">Hai làng nghề trong một ngày</h3>
@@ -425,7 +479,10 @@
           </article>
 
           <article class="tour" tabindex="0">
-            <div class="tour__media"><img data-asset="tour-cyclo" src="/assets/tour-cyclo.jpg" alt="Xích lô trên phố Hà Nội buổi tối" loading="lazy" /></div>
+            <div class="tour__media"><picture>
+            <source type="image/webp" srcset="/assets/tour-cyclo-900.webp 900w, /assets/tour-cyclo-1200.webp 1200w" sizes="(min-width: 760px) 25vw, 100vw" />
+            <img data-asset="tour-cyclo" src="/assets/tour-cyclo.jpg" alt="Ngõ Hà Nội ban đêm rợp đèn lồng, đường ray chạy giữa nhà" loading="lazy" />
+          </picture></div>
             <div class="tour__info">
               <span class="label label--brass" data-vi="2 giờ · xích lô" data-en="2 hours · cyclo">2 giờ · xích lô</span>
               <h3 data-vi="Hà Nội về đêm bằng xích lô" data-en="Hanoi at night by cyclo">Hà Nội về đêm bằng xích lô</h3>
@@ -441,7 +498,10 @@
       <!-- 07 · THE INVITATION -->
       <section class="invitation" id="loimoi" data-scene="loimoi">
         <div class="invitation__media">
-          <img data-asset="sunset" src="/assets/sunset.jpg" alt="Hoàng hôn trên hồ Hà Nội" loading="lazy" />
+          <picture>
+            <source type="image/webp" srcset="/assets/sunset-900.webp 900w, /assets/sunset-1920.webp 1920w" sizes="100vw" />
+            <img data-asset="sunset" src="/assets/sunset.jpg" alt="Hoàng hôn trên hồ Hà Nội" loading="lazy" />
+          </picture>
           <div class="invitation__scrim"></div>
         </div>
         <div class="invitation__content">

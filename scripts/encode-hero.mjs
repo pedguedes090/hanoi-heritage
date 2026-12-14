@@ -20,5 +20,10 @@ for (const job of jobs) {
 const still = `scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,${GRADE}`;
 await run('ffmpeg', ['-v', 'error', '-y', '-ss', '1.5', '-i', SRC, '-frames:v', '1', '-vf', still, '-q:v', '4', 'public/assets/hero-poster.jpg']);
 console.log('wrote public/assets/hero-poster.jpg');
-await run('ffmpeg', ['-v', 'error', '-y', '-ss', '1.5', '-i', SRC, '-frames:v', '1', '-vf', still, '-c:v', 'libwebp', '-quality', '72', '-compression_level', '6', 'public/assets/hero-poster.webp']);
-console.log('wrote public/assets/hero-poster.webp');
+for (const w of [900, 1600]) {
+  const h = Math.round((w * 9) / 16);
+  const vf = `scale=${w}:${h}:force_original_aspect_ratio=increase:flags=lanczos,crop=${w}:${h},${GRADE}`;
+  await run('ffmpeg', ['-v', 'error', '-y', '-ss', '1.5', '-i', SRC, '-frames:v', '1', '-vf', vf, '-c:v', 'libwebp', '-quality', '74', '-compression_level', '6', `public/assets/hero-poster-${w}.webp`]);
+  console.log(`wrote public/assets/hero-poster-${w}.webp`);
+}
+

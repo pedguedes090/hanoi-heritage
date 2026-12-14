@@ -56,9 +56,14 @@ function hero() {
   // The film is not part of first paint: the still is painted, and the clip is
   // fetched once the page is interactive, then cross-faded when it can play.
   const video = document.querySelector('.hero__video');
-  if (video) {
+  const filmWorthIt = window.matchMedia('(min-width: 761px)').matches && !navigator.connection?.saveData;
+  if (video && !filmWorthIt) video.remove();
+  else if (video) {
     video.addEventListener('playing', () => video.classList.add('is-live'), { once: true });
     const start = () => {
+      // autoplay lives here, not in the markup: with autoplay set the browser
+      // fetches the clip before the script can decide the viewport does not need it.
+      video.autoplay = true;
       video.preload = 'auto';
       video.load();
       const attempt = video.play();

@@ -43,15 +43,26 @@ for (const job of jobs) {
     console.warn(`MISSING file: ${src}`);
     continue;
   }
-  const vf = [
-    `scale=${Math.round(job.w * (job.z || 1))}:${Math.round(job.h * (job.z || 1))}:force_original_aspect_ratio=increase:flags=lanczos`,
-    `crop=${job.w}:${job.h}`,
+  const grade = [
     // one grade for every source, so four photographers read as one shoot
     'eq=contrast=1.07:saturation=0.8:gamma=0.97',
     'colorbalance=rs=-0.02:bs=0.035:rm=0.01:bm=0.01',
     "curves=all='0/0.035 0.5/0.5 1/0.985'",
   ].join(',');
-  await run('ffmpeg', ['-v', 'error', '-y', '-i', src, '-vf', vf, '-q:v', '4', '-pix_fmt', 'yuvj420p', `${OUT}/${job.file}`]);
+
+  const cut = (w, h) =>
+    `scale=${Math.round(w * (job.z || 1))}:${Math.round(h * (job.z || 1))}:force_original_aspect_ratio=increase:flags=lanczos,crop=${w}:${h},${grade}`;
+
+  // JPEG fallback at full size
+  await run('ffmpeg', ['-v', 'error', '-y', '-i', src, '-vf', cut(job.w, job.h), '-q:v', '4', '-pix_fmt', 'yuvj420p', `${OUT}/${job.file}`]);
+
+  // WebP at two widths, so a phone never downloads a desktop crop
+  const base = job.file.replace(/\.jpg$/, '');
+  const widths = [...new Set([Math.min(900, job.w), job.w])];
+  for (const w of widths) {
+    const h = Math.round((job.h / job.w) * w);
+    await run('ffmpeg', ['-v', 'error', '-y', '-i', src, '-vf', cut(w, h), '-c:v', 'libwebp', '-quality', '72', '-compression_level', '6', `${OUT}/${base}-${w}.webp`]);
+  }
   done += 1;
 }
 

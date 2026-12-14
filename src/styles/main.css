@@ -70,6 +70,11 @@ video {
   max-width: 100%;
 }
 
+/* <picture> only exists to pick a source; it must not create a box. */
+picture {
+  display: contents;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -367,10 +372,6 @@ body.is-fullbleed .chapters {
   inset: 0;
   z-index: -1;
   overflow: clip;
-}
-.hero__media picture {
-  position: absolute;
-  inset: 0;
 }
 .hero__video,
 .hero__still {
