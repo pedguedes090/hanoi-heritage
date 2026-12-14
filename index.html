@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hà Nội — Ngàn năm, một hành trình</title>
+    <meta
+      name="description"
+      content="Một hành trình điện ảnh qua Hà Nội: phố cổ, hương vị phố phường, làng nghề và những con đường của một thiên niên kỷ."
+    />
+    <meta property="og:title" content="Hà Nội — Ngàn năm, một hành trình" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/playfair-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/bevietnam-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <a class="skip" href="#disan" data-vi="Bỏ qua phần mở đầu" data-en="Skip the opening">Bỏ qua phần mở đầu</a>
+
+    <header class="topbar" id="topbar">
+      <a class="wordmark" href="#hero" aria-label="Hà Nội">
+        <span>HÀ</span><span class="wordmark__space"></span><span>NỘI</span>
+      </a>
+      <nav class="nav" aria-label="Chương">
+        <a href="#disan" data-vi="Di sản" data-en="Heritage">Di sản</a>
+        <a href="#amthuc" data-vi="Ẩm thực" data-en="Taste">Ẩm thực</a>
+        <a href="#langnghe" data-vi="Làng nghề" data-en="Craft">Làng nghề</a>
+        <a href="#hanhtrinh" data-vi="Hành trình" data-en="Journey">Hành trình</a>
+        <a href="#trainghiem" data-vi="Trải nghiệm" data-en="Experiences">Trải nghiệm</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
+        <button type="button" class="lang__btn is-active" data-lang="vi" aria-pressed="true">VI</button>
+        <span class="lang__sep" aria-hidden="true">/</span>
+        <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <nav class="chapters" aria-label="Mục lục">
+      <ol>
+        <li><a href="#hero" data-chapter="hero"><i>01</i><span data-vi="Mở đầu" data-en="Opening">Mở đầu</span></a></li>
+        <li><a href="#disan" data-chapter="disan"><i>02</i><span data-vi="Di sản" data-en="Heritage">Di sản</span></a></li>
+        <li><a href="#amthuc" data-chapter="amthuc"><i>03</i><span data-vi="Ẩm thực" data-en="Taste">Ẩm thực</span></a></li>
+        <li><a href="#langnghe" data-chapter="langnghe"><i>04</i><span data-vi="Làng nghề" data-en="Craft">Làng nghề</span></a></li>
+        <li><a href="#hanhtrinh" data-chapter="hanhtrinh"><i>05</i><span data-vi="Hành trình" data-en="Journey">Hành trình</span></a></li>
+        <li><a href="#trainghiem" data-chapter="trainghiem"><i>06</i><span data-vi="Trải nghiệm" data-en="Experiences">Trải nghiệm</span></a></li>
+        <li><a href="#loimoi" data-chapter="loimoi"><i>07</i><span data-vi="Lời mời" data-en="Invitation">Lời mời</span></a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <!-- 01 · HERO -->
+      <section class="hero" id="hero" data-scene="hero">
+        <div class="hero__media">
+          <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="/assets/hero-poster.jpg">
+            <source src="/assets/hero.webm" type="video/webm" />
+            <source src="/assets/hero.mp4" type="video/mp4" />
+          </video>
+          <img class="hero__still" src="/assets/hero-poster.jpg" alt="" aria-hidden="true" />
+          <div class="hero__scrim"></div>
+          <div class="hero__grain" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero__type">
+          <p class="label label--brass hero__eyebrow" data-vi="Quận Hoàn Kiếm · Hà Nội" data-en="Hoan Kiem · Hanoi">Quận Hoàn Kiếm · Hà Nội</p>
+          <h1 class="hero__title">
+            <span class="line"><span class="line__in">Hà Nội</span></span>
+            <span class="line line--sub"
+              ><span class="line__in" data-vi="Ngàn năm, một hành trình" data-en="A thousand years, one journey"
+                >Ngàn năm, một hành trình</span
+              ></span
+            >
+          </h1>
+          <p class="hero__lede" data-vi="Một ngày ở phố cổ, một thiên niên kỷ ở phía sau." data-en="One day in the Old Quarter, a millennium behind it.">
+            Một ngày ở phố cổ, một thiên niên kỷ ở phía sau.
+          </p>
+          <a class="hero__cta" href="#disan">
+            <span data-vi="Bắt đầu hành trình" data-en="Begin the journey">Bắt đầu hành trình</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <dl class="hero__meta">
+          <div><dt data-vi="Vĩ độ" data-en="Latitude">Vĩ độ</dt><dd>21.0285° N</dd></div>
+          <div><dt data-vi="Kinh độ" data-en="Longitude">Kinh độ</dt><dd>105.8542° E</dd></div>
+          <div><dt data-vi="Thành lập" data-en="Founded">Thành lập</dt><dd>1010</dd></div>
+        </dl>
+      </section>
+
+      <!-- 02 · THE HERITAGE -->
+      <section class="heritage" id="disan" data-scene="disan">
+        <div class="heritage__grid">
+          <div class="heritage__text">
+            <h2 class="h2" data-vi="Dấu chân ngàn năm" data-en="Footprints of a thousand years">Dấu chân ngàn năm</h2>
+            <p data-vi="Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư về Đại La và đặt tên nơi này là Thăng Long, rồng bay lên. Một nghìn năm sau, những con phố vẫn giữ nguyên tên nghề cũ: Hàng Bạc, Hàng Mã, Hàng Thiếc, Hàng Chiếu.">
+              Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư về Đại La và đặt tên nơi này là Thăng Long, rồng bay lên. Một nghìn năm sau,
+              những con phố vẫn giữ nguyên tên nghề cũ: Hàng Bạc, Hàng Mã, Hàng Thiếc, Hàng Chiếu.
+            </p>
+            <p data-vi="Phố cổ không phải một bảo tàng. Nó vẫn bán, vẫn nấu, vẫn cãi nhau về giá cả mỗi sáng. Người Hà Nội sống trong di sản của mình thay vì đứng ngoài ngắm nó.">
+              Phố cổ không phải một bảo tàng. Nó vẫn bán, vẫn nấu, vẫn cãi nhau về giá cả mỗi sáng. Người Hà Nội sống trong di sản
+              của mình thay vì đứng ngoài ngắm nó.
+            </p>
+            <a class="link" href="#hanhtrinh"><span data-vi="Xem bản đồ hành trình" data-en="See the route">Xem bản đồ hành trình</span> <span aria-hidden="true">→</span></a>
+          </div>
+
+          <figure class="heritage__figure">
+            <div class="heritage__frame">
+              <img data-asset="heritage-street" src="/assets/heritage-street.jpg" alt="Phố cổ Hà Nội với những ô cửa và ban công cũ" loading="lazy" />
+            </div>
+            <figcaption>
+              <span data-vi="Nhà thờ Lớn, phố Nhà Chung" data-en="St Joseph's Cathedral, Nha Chung">Nhà thờ Lớn, phố Nhà Chung</span>
+              <span class="cap__num">21.0345° N</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <blockquote class="pull">
+          <p data-vi="“Một nghìn năm lịch sử đi qua những ô cửa.”" data-en="“A thousand years of history passes through a window frame.”">“Một nghìn năm lịch sử đi qua những ô cửa.”</p>
+        </blockquote>
+      </section>
+
+      <!-- 03 · THE TASTE -->
+      <section class="taste" id="amthuc" data-scene="amthuc">
+        <div class="taste__head">
+          <h2 class="h2" data-vi="Hương vị phố phường" data-en="The taste of the streets">Hương vị phố phường</h2>
+          <p class="taste__lede" data-vi="Năm món, năm câu chuyện, và không món nào cần một dòng quảng cáo." data-en="Five dishes, five stories, and none of them needs an advertisement.">
+            Năm món, năm câu chuyện, và không món nào cần một dòng quảng cáo.
+          </p>
+        </div>
+
+        <div class="taste__viewport">
+          <div class="taste__track">
+            <article class="dish">
+              <div class="dish__media"><img data-asset="dish-pho" src="/assets/dish-pho.jpg" alt="Bát phở bò nóng với hành và rau thơm" loading="lazy" /></div>
+              <div class="dish__body">
+                <span class="label label--brass" data-vi="Món nước" data-en="Broth">Món nước</span>
+                <h3 data-vi="Phở bò" data-en="Beef pho">Phở bò</h3>
+                <p data-vi="Xương bò ninh tám tiếng, gừng nướng và hồi quế cho vào túi vải. Nước dùng trong, không nêm gì thêm ngoài muối và nước mắm.">
+                  Xương bò ninh tám tiếng, gừng nướng và hồi quế cho vào túi vải. Nước dùng trong, không nêm gì thêm ngoài muối và
+                  nước mắm.
+                </p>
+                <span class="dish__where" data-vi="Quán sáng, 6 giờ" data-en="Morning stalls, 6am">Quán sáng, 6 giờ</span>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__media"><img data-asset="dish-buncha" src="/assets/dish-buncha.jpg" alt="Bún chả với thịt nướng và bát nước chấm" loading="lazy" /></div>
+              <div class="dish__body">
+                <span class="label label--brass" data-vi="Món nướng" data-en="Grilled">Món nướng</span>
+                <h3 data-vi="Bún chả" data-en="Bun cha">Bún chả</h3>
+                <p data-vi="Thịt ba chỉ và thịt viên nướng trên than hoa đến khi mép cháy, ăn với bún rối và bát nước chấm có đu đủ muối.">
+                  Thịt ba chỉ và thịt viên nướng trên than hoa đến khi mép cháy, ăn với bún rối và bát nước chấm có đu đủ muối.
+                </p>
+                <span class="dish__where" data-vi="Phố Hàng Mành, 11 giờ" data-en="Hang Manh, 11am">Phố Hàng Mành, 11 giờ</span>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__media"><img data-asset="dish-eggcoffee" src="/assets/dish-eggcoffee.jpg" alt="Cốc cà phê trứng với lớp kem trứng vàng" loading="lazy" /></div>
+              <div class="dish__body">
+                <span class="label label--brass" data-vi="Đồ uống" data-en="Drink">Đồ uống</span>
+                <h3 data-vi="Cà phê trứng" data-en="Egg coffee">Cà phê trứng</h3>
+                <p data-vi="Từ năm 1946, khi sữa khan hiếm, người ta đánh lòng đỏ trứng với đường thay cho sữa. Cốc cà phê phải đặt trong bát nước nóng để giữ lớp kem.">
+                  Từ năm 1946, khi sữa khan hiếm, người ta đánh lòng đỏ trứng với đường thay cho sữa. Cốc cà phê phải đặt trong bát
+                  nước nóng để giữ lớp kem.
+                </p>
+                <span class="dish__where" data-vi="Ngõ nhỏ phố Nguyễn Hữu Huân" data-en="A lane off Nguyen Huu Huan">Ngõ nhỏ phố Nguyễn Hữu Huân</span>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__media"><img data-asset="dish-chaca" src="/assets/dish-chaca.jpg" alt="Chả cá với thì là và mắm tôm" loading="lazy" /></div>
+              <div class="dish__body">
+                <span class="label label--brass" data-vi="Món rán" data-en="Pan-fried">Món rán</span>
+                <h3 data-vi="Chả cá Lã Vọng" data-en="La Vong fish">Chả cá Lã Vọng</h3>
+                <p data-vi="Cá lăng ướp nghệ và mẻ, rán ngay trên bếp than giữa bàn ăn, rắc thì là, chấm mắm tôm.">
+                  Cá lăng ướp nghệ và mẻ, rán ngay trên bếp than giữa bàn ăn, rắc thì là, chấm mắm tôm.
+                </p>
+                <span class="dish__where" data-vi="Phố Chả Cá, 19 giờ" data-en="Cha Ca street, 7pm">Phố Chả Cá, 19 giờ</span>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__media"><img data-asset="dish-bunrieu" src="/assets/dish-bunrieu.jpg" alt="Bát bún riêu với cà chua, đậu phụ và rau sống" loading="lazy" /></div>
+              <div class="dish__body">
+                <span class="label label--brass" data-vi="Bún &amp; canh" data-en="Noodle soup">Bún &amp; canh</span>
+                <h3 data-vi="Bún riêu" data-en="Crab noodle soup">Bún riêu</h3>
+                <p data-vi="Gạch cua đồng nấu cùng cà chua, đậu phụ rán và một thìa mắm tôm ở đáy bát. Ăn nóng, thêm rau sống và chút chanh.">
+                  Gạch cua đồng nấu cùng cà chua, đậu phụ rán và một thìa mắm tôm ở đáy bát. Ăn nóng, thêm rau sống và chút chanh.
+                </p>
+                <span class="dish__where" data-vi="Phố Lò Đúc, 7 giờ" data-en="Lo Duc street, 7am">Phố Lò Đúc, 7 giờ</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="taste__progress" aria-hidden="true"><span class="taste__bar"></span></div>
+      </section>
+
+      <!-- 04 · THE CULTURE -->
+      <section class="craft" id="langnghe" data-scene="langnghe">
+        <div class="craft__intro">
+          <h2 class="h2" data-vi="Nơi thời gian ở lại" data-en="Where time stays">Nơi thời gian ở lại</h2>
+          <p class="craft__lede" data-vi="Ba làng nghề nằm trong bán kính bốn mươi cây số, mỗi làng giữ một bí quyết đã truyền qua hơn mười thế hệ." data-en="Three craft villages within forty kilometres of the city, each holding a skill passed through more than ten generations.">
+            Ba làng nghề nằm trong bán kính bốn mươi cây số, mỗi làng giữ một bí quyết đã truyền qua hơn mười thế hệ.
+          </p>
+        </div>
+
+        <div class="craft__stack">
+          <article class="craft__card" data-card="1">
+            <div class="craft__img"><img data-asset="craft-incense" src="/assets/craft-incense.jpg" alt="Những bó hương đỏ phơi ở làng Quảng Phú Cầu" loading="lazy" /></div>
+            <div class="craft__copy">
+              <span class="label label--brass" data-vi="Làng hương · Ứng Hòa" data-en="Incense village · Ung Hoa">Làng hương · Ứng Hòa</span>
+              <h3 data-vi="Quảng Phú Cầu" data-en="Quang Phu Cau">Quảng Phú Cầu</h3>
+              <p data-vi="Hơn sáu trăm hộ làm hương, và vào những ngày nắng khô, cả làng đỏ lên vì những bó hương xếp như nan quạt. Từ Hà Nội đi khoảng ba mươi lăm cây số.">
+                Hơn sáu trăm hộ làm hương, và vào những ngày nắng khô, cả làng đỏ lên vì những bó hương xếp như nan quạt. Từ Hà Nội
+                đi khoảng ba mươi lăm cây số.
+              </p>
+            </div>
+          </article>
+
+          <article class="craft__card" data-card="2">
+            <div class="craft__img"><img data-asset="craft-ceramic" src="/assets/craft-ceramic.jpg" alt="Gốm Bát Tràng đang được nặn trên bàn xoay" loading="lazy" /></div>
+            <div class="craft__copy">
+              <span class="label label--brass" data-vi="Làng gốm · Gia Lâm" data-en="Ceramic village · Gia Lam">Làng gốm · Gia Lâm</span>
+              <h3 data-vi="Bát Tràng" data-en="Bat Trang">Bát Tràng</h3>
+              <p data-vi="Làng gốm ven sông Hồng, có tên từ những bát gốm tiến vua. Đất trắng, men tro, lửa lò đêm, và những bàn tay định hình mọi thứ trước khi bánh xe kịp quay.">
+                Làng gốm ven sông Hồng, có tên từ những bát gốm tiến vua. Đất trắng, men tro, lửa lò đêm, và những bàn tay định hình
+                mọi thứ trước khi bánh xe kịp quay.
+              </p>
+            </div>
+          </article>
+
+          <article class="craft__card" data-card="3">
+            <div class="craft__img"><img data-asset="craft-dongho" src="/assets/craft-dongho.jpg" alt="Nghệ nhân in tranh Đông Hồ bằng ván khắc gỗ" loading="lazy" /></div>
+            <div class="craft__copy">
+              <span class="label label--brass" data-vi="Làng tranh · Thuận Thành" data-en="Folk print village · Thuan Thanh">Làng tranh · Thuận Thành</span>
+              <h3 data-vi="Tranh Đông Hồ" data-en="Dong Ho prints">Tranh Đông Hồ</h3>
+              <p data-vi="Mỗi bức tranh là bốn lần in ván gỗ lên giấy điệp làm từ vỏ điệp và bột gạo, màu lấy từ lá, than và gỉ đồng. Cả làng chỉ còn vài hộ giữ đủ bộ ván.">
+                Mỗi bức tranh là bốn lần in ván gỗ lên giấy điệp làm từ vỏ điệp và bột gạo, màu lấy từ lá, than và gỉ đồng. Cả làng
+                chỉ còn vài hộ giữ đủ bộ ván.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 05 · THE JOURNEY -->
+      <section class="journey" id="hanhtrinh" data-scene="hanhtrinh">
+        <div class="journey__head">
+          <h2 class="h2" data-vi="Một ngày tại Hà Nội" data-en="One day in Hanoi">Một ngày tại Hà Nội</h2>
+          <p data-vi="Lộ trình dưới đây đi ngược chiều xe máy buổi sáng và xuôi chiều hoàng hôn. Năm điểm dừng, khoảng hai mươi cây số." data-en="The route below goes against the morning motorbike tide and with the sunset. Five stops, about twenty kilometres.">
+            Lộ trình dưới đây đi ngược chiều xe máy buổi sáng và xuôi chiều hoàng hôn. Năm điểm dừng, khoảng hai mươi cây số.
+          </p>
+        </div>
+
+        <div class="journey__layout">
+          <div class="journey__map">
+            <svg viewBox="0 0 600 750" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Bản đồ lộ trình một ngày ở Hà Nội">
+              <defs>
+                <pattern id="hatch" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+                  <line x1="0" y1="0" x2="0" y2="7" stroke="#26241f" stroke-width="0.6" opacity="0.2" />
+                </pattern>
+              </defs>
+
+              <g class="map__blocks">
+                <rect x="222" y="330" width="208" height="170" fill="url(#hatch)" stroke="none" />
+                <rect x="240" y="236" width="76" height="56" class="map__block" />
+                <rect x="336" y="238" width="62" height="54" class="map__block" />
+                <rect x="250" y="566" width="86" height="52" class="map__block" />
+                <rect x="470" y="352" width="34" height="40" class="map__block" />
+              </g>
+
+              <g class="map__grid">
+                <path d="M222 372 H 430" /><path d="M222 412 H 430" /><path d="M222 452 H 430" />
+                <path d="M262 330 V 500" /><path d="M306 330 V 500" /><path d="M350 330 V 500" /><path d="M396 330 V 500" />
+                <path d="M96 560 C 190 528, 300 566, 430 534" class="map__grid-bold" />
+                <path d="M300 200 V 660" class="map__grid-bold" />
+                <path d="M100 268 H 430" class="map__grid-bold" />
+                <path d="M440 420 H 556" class="map__bridge" />
+                <path d="M440 520 H 556" class="map__bridge" />
+              </g>
+
+              <path class="map__river" d="M470 -10 C 496 130, 458 260, 484 386 C 504 486, 474 610, 494 760" />
+              <path class="map__lake" d="M64 152 C 118 118, 186 132, 204 178 C 222 226, 182 268, 132 272 C 82 276, 44 240, 42 196 C 41 176, 48 164, 64 152 Z" />
+              <path class="map__lake map__lake--small" d="M272 500 C 294 490, 312 500, 314 516 C 316 534, 298 546, 282 542 C 264 538, 254 524, 258 512 Z" />
+
+              <path
+                class="map__route"
+                id="route"
+                pathLength="100"
+                d="M290 520 C 306 492 330 462 350 430 C 344 386 318 336 300 300 C 350 286 420 274 462 300 C 486 314 500 342 512 372 C 470 340 396 300 300 274 C 232 258 176 214 142 196"
+              />
+
+              <g class="map__dots">
+                <circle class="map__dot" data-stop="1" cx="290" cy="520" r="7" />
+                <circle class="map__dot" data-stop="2" cx="350" cy="430" r="7" />
+                <circle class="map__dot" data-stop="3" cx="300" cy="300" r="7" />
+                <circle class="map__dot" data-stop="4" cx="512" cy="372" r="7" />
+                <circle class="map__dot" data-stop="5" cx="142" cy="196" r="7" />
+              </g>
+
+              <g class="map__labels">
+                <text x="96" y="238">Hồ Tây</text>
+                <text x="250" y="572">Hồ Gươm</text>
+                <text x="240" y="360">Phố cổ</text>
+                <text x="176" y="292">Văn Miếu</text>
+                <text x="452" y="402">Bát Tràng</text>
+                <text x="430" y="700">Sông Hồng</text>
+                <text class="map__num" x="302" y="510">1</text>
+                <text class="map__num" x="362" y="420">2</text>
+                <text class="map__num" x="312" y="292">3</text>
+                <text class="map__num" x="524" y="362">4</text>
+                <text class="map__num" x="116" y="188">5</text>
+              </g>
+            </svg>
+            <p class="map__legend">
+              <span><i class="legend-dot"></i><span data-vi="Điểm dừng" data-en="Stop">Điểm dừng</span></span>
+              <span><i class="legend-line"></i><span data-vi="Lộ trình trong ngày" data-en="The day's route">Lộ trình trong ngày</span></span>
+              <span class="map__scale">1 : 42 000</span>
+            </p>
+          </div>
+
+          <ol class="timeline">
+            <li class="stop" data-stop="1">
+              <time>06:00</time>
+              <div>
+                <h3 data-vi="Hồ Gươm" data-en="Hoan Kiem Lake">Hồ Gươm</h3>
+                <p data-vi="Sương còn trên mặt nước, người tập thể dục thành từng vòng quanh Tháp Rùa. Đây là lúc Hà Nội yên nhất trong ngày.">
+                  Sương còn trên mặt nước, người tập thể dục thành từng vòng quanh Tháp Rùa. Đây là lúc Hà Nội yên nhất trong ngày.
+                </p>
+                <figure><img data-asset="journey-lake" src="/assets/journey-lake.jpg" alt="Hồ Gươm buổi sớm" loading="lazy" /></figure>
+              </div>
+            </li>
+            <li class="stop" data-stop="2">
+              <time>08:00</time>
+              <div>
+                <h3 data-vi="Chợ Đồng Xuân và phố cổ" data-en="Dong Xuan market and the Old Quarter">Chợ Đồng Xuân và phố cổ</h3>
+                <p data-vi="Chợ bán buôn từ bốn giờ sáng. Sau đó là bát bánh cuốn nóng ở một hàng không có biển hiệu, chỉ có hàng người đứng chờ.">
+                  Chợ bán buôn từ bốn giờ sáng. Sau đó là bát bánh cuốn nóng ở một hàng không có biển hiệu, chỉ có hàng người đứng chờ.
+                </p>
+                <figure><img data-asset="journey-market" src="/assets/journey-market.jpg" alt="Chợ Đồng Xuân" loading="lazy" /></figure>
+              </div>
+            </li>
+            <li class="stop" data-stop="3">
+              <time>10:30</time>
+              <div>
+                <h3 data-vi="Văn Miếu — Quốc Tử Giám" data-en="Temple of Literature">Văn Miếu — Quốc Tử Giám</h3>
+                <p data-vi="Trường đại học đầu tiên của Việt Nam, lập năm 1076. Bia tiến sĩ đặt trên lưng rùa đá, khắc tên những người đã học ở đây chín trăm năm trước.">
+                  Trường đại học đầu tiên của Việt Nam, lập năm 1076. Bia tiến sĩ đặt trên lưng rùa đá, khắc tên những người đã học ở
+                  đây chín trăm năm trước.
+                </p>
+                <figure><img data-asset="journey-temple" src="/assets/journey-temple.jpg" alt="Văn Miếu" loading="lazy" /></figure>
+              </div>
+            </li>
+            <li class="stop" data-stop="4">
+              <time>14:00</time>
+              <div>
+                <h3 data-vi="Bát Tràng bằng xe máy" data-en="Bat Tràng by motorbike">Bát Tràng bằng xe máy</h3>
+                <p data-vi="Qua cầu Chương Dương, theo đê sông Hồng. Buổi chiều trong xưởng gốm mát hơn ngoài phố, và người thợ có thể chỉ cho bạn cách nặn trong mười phút.">
+                  Qua cầu Chương Dương, theo đê sông Hồng. Buổi chiều trong xưởng gốm mát hơn ngoài phố, và người thợ có thể chỉ cho
+                  bạn cách nặn trong mười phút.
+                </p>
+                <figure><img data-asset="journey-ceramic" src="/assets/journey-ceramic.jpg" alt="Xưởng gốm Bát Tràng" loading="lazy" /></figure>
+              </div>
+            </li>
+            <li class="stop" data-stop="5">
+              <time>17:30</time>
+              <div>
+                <h3 data-vi="Hồ Tây lúc hoàng hôn" data-en="West Lake at sunset">Hồ Tây lúc hoàng hôn</h3>
+                <p data-vi="Mặt hồ đủ rộng để hoàng hôn kéo dài. Cá quẫy, thuyền nhỏ, và một hàng cà phê trên tầng hai nhìn xuống nước.">
+                  Mặt hồ đủ rộng để hoàng hôn kéo dài. Cá quẫy, thuyền nhỏ, và một hàng cà phê trên tầng hai nhìn xuống nước.
+                </p>
+                <figure><img data-asset="journey-sunset" src="/assets/journey-sunset.jpg" alt="Hồ Tây lúc hoàng hôn" loading="lazy" /></figure>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 06 · THE EXPERIENCES -->
+      <section class="experiences" id="trainghiem" data-scene="trainghiem">
+        <div class="experiences__head">
+          <h2 class="h2" data-vi="Chọn hành trình của bạn" data-en="Choose your route">Chọn hành trình của bạn</h2>
+        </div>
+
+        <div class="tours">
+          <article class="tour" tabindex="0">
+            <div class="tour__media"><img data-asset="tour-dawn" src="/assets/tour-dawn.jpg" alt="Phố cổ lúc bình minh" loading="lazy" /></div>
+            <div class="tour__info">
+              <span class="label label--brass" data-vi="3 giờ · nhóm tối đa 6" data-en="3 hours · max 6 people">3 giờ · nhóm tối đa 6</span>
+              <h3 data-vi="Phố cổ lúc bình minh" data-en="Old Quarter at dawn">Phố cổ lúc bình minh</h3>
+              <p data-vi="Đi bộ trước khi phố mở cửa. Chợ sớm, phở sáng, và những người mở cửa hàng đầu tiên." data-en="Walk before the street wakes. The early market, morning pho, and the first people to open their doors.">
+                Đi bộ trước khi phố mở cửa. Chợ sớm, phở sáng, và những người mở cửa hàng đầu tiên.
+              </p>
+              <span class="tour__price">590.000₫</span>
+            </div>
+          </article>
+
+          <article class="tour" tabindex="0">
+            <div class="tour__media"><img data-asset="tour-food" src="/assets/tour-food.jpg" alt="Quán ăn đêm ở phố cổ" loading="lazy" /></div>
+            <div class="tour__info">
+              <span class="label label--brass" data-vi="4 giờ · nhóm tối đa 8" data-en="4 hours · max 8 people">4 giờ · nhóm tối đa 8</span>
+              <h3 data-vi="Ăn đêm phố cổ" data-en="Night eating in the Old Quarter">Ăn đêm phố cổ</h3>
+              <p data-vi="Năm quán, tất cả đều không có trong danh sách nào. Bún chả, chả cá, và cà phê trứng ở tầng hai một ngôi nhà cũ." data-en="Five stalls, none of them on a list. Bun cha, cha ca, and egg coffee on the second floor of an old house.">
+                Năm quán, tất cả đều không có trong danh sách nào. Bún chả, chả cá, và cà phê trứng ở tầng hai một ngôi nhà cũ.
+              </p>
+              <span class="tour__price">850.000₫</span>
+            </div>
+          </article>
+
+          <article class="tour" tabindex="0">
+            <div class="tour__media"><img data-asset="tour-craft" src="/assets/tour-craft.jpg" alt="Làng hương Quảng Phú Cầu" loading="lazy" /></div>
+            <div class="tour__info">
+              <span class="label label--brass" data-vi="8 giờ · xe riêng" data-en="8 hours · private car">8 giờ · xe riêng</span>
+              <h3 data-vi="Hai làng nghề trong một ngày" data-en="Two craft villages in a day">Hai làng nghề trong một ngày</h3>
+              <p data-vi="Quảng Phú Cầu buổi sáng, Bát Tràng buổi chiều. Có thời gian ngồi lại với người thợ thay vì chỉ chụp ảnh." data-en="Quang Phu Cau in the morning, Bat Trang in the afternoon. Time to sit with the makers instead of just photographing them.">
+                Quảng Phú Cầu buổi sáng, Bát Tràng buổi chiều. Có thời gian ngồi lại với người thợ thay vì chỉ chụp ảnh.
+              </p>
+              <span class="tour__price">1.250.000₫</span>
+            </div>
+          </article>
+
+          <article class="tour" tabindex="0">
+            <div class="tour__media"><img data-asset="tour-cyclo" src="/assets/tour-cyclo.jpg" alt="Xích lô trên phố Hà Nội buổi tối" loading="lazy" /></div>
+            <div class="tour__info">
+              <span class="label label--brass" data-vi="2 giờ · xích lô" data-en="2 hours · cyclo">2 giờ · xích lô</span>
+              <h3 data-vi="Hà Nội về đêm bằng xích lô" data-en="Hanoi at night by cyclo">Hà Nội về đêm bằng xích lô</h3>
+              <p data-vi="Từ Hàng Mã qua phố đèn lồng, vòng quanh hồ, kết thúc bằng một cốc trà chanh trên vỉa hè." data-en="From Hang Ma through the lantern street, around the lake, ending with iced tea on the pavement.">
+                Từ Hàng Mã qua phố đèn lồng, vòng quanh hồ, kết thúc bằng một cốc trà chanh trên vỉa hè.
+              </p>
+              <span class="tour__price">450.000₫</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 07 · THE INVITATION -->
+      <section class="invitation" id="loimoi" data-scene="loimoi">
+        <div class="invitation__media">
+          <img data-asset="sunset" src="/assets/sunset.jpg" alt="Hoàng hôn trên hồ Hà Nội" loading="lazy" />
+          <div class="invitation__scrim"></div>
+        </div>
+        <div class="invitation__content">
+          <h2 class="h2 h2--display" data-vi="Hẹn gặp bạn tại Hà Nội" data-en="We will see you in Hanoi">Hẹn gặp bạn tại Hà Nội</h2>
+          <p class="invitation__lede" data-vi="Để lại ngày bạn đến, chúng tôi sẽ gửi một lộ trình viết riêng cho chuyến đi đó, kèm tên những quán còn mở lúc bạn xuống phố." data-en="Leave the day you arrive; we will send a route written for that trip, with the names of the stalls still open when you go out.">
+            Để lại ngày bạn đến, chúng tôi sẽ gửi một lộ trình viết riêng cho chuyến đi đó, kèm tên những quán còn mở lúc bạn xuống
+            phố.
+          </p>
+          <form class="booking" novalidate>
+            <div class="field">
+              <label for="when" data-vi="Ngày đến" data-en="Arrival date">Ngày đến</label>
+              <input id="when" name="when" type="text" inputmode="numeric" placeholder="dd/mm/yyyy" autocomplete="off" pattern="\d{2}/\d{2}/\d{4}" required />
+            </div>
+            <div class="field">
+              <label for="guests" data-vi="Số người" data-en="Guests">Số người</label>
+              <input id="guests" name="guests" type="number" min="1" max="12" value="2" required />
+            </div>
+            <div class="field">
+              <label for="email" data-vi="Email" data-en="Email">Email</label>
+              <input id="email" name="email" type="email" placeholder="ban@email.com" required />
+            </div>
+            <button type="submit" class="btn" data-vi="Gửi lộ trình cho tôi" data-en="Send me the route">Gửi lộ trình cho tôi</button>
+            <p class="booking__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <footer class="footer">
+          <p class="footer__mark">HÀ NỘI · 1010 — 2025</p>
+          <p class="footer__note">
+            <a class="footer__link" href="credits.html" data-vi="Ghi công ảnh" data-en="Image credits">Ghi công ảnh</a>
+            <span data-vi="· Ảnh và phim thuộc về các tác giả được ghi ở đó. Giá tour là giá tham khảo." data-en="· Photographs and film belong to the authors credited there. Tour prices are indicative.">· Ảnh và phim thuộc về các tác giả được ghi ở đó. Giá tour là giá tham khảo.</span>
+          </p>
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

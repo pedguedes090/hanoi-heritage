@@ -1,0 +1,11 @@
+import { chromium } from 'playwright-core';
+const b=await chromium.launch({executablePath:'C:/Users/dun/AppData/Local/Google/Chrome/Application/chrome.exe',headless:true});
+const p=await (await b.newContext({viewport:{width:1440,height:900}})).newPage();
+await p.goto('http://localhost:5173/',{waitUntil:'networkidle'});
+await p.waitForTimeout(2000);
+const at0=await p.evaluate(()=>[...document.querySelectorAll('.nav a')].map(a=>({t:a.textContent.trim(), cur:a.classList.contains('is-current')})));
+await p.evaluate(()=>window.scrollTo(0,1500));
+await p.waitForTimeout(1500);
+const at15=await p.evaluate(()=>[...document.querySelectorAll('.nav a')].map(a=>({t:a.textContent.trim(), cur:a.classList.contains('is-current')})));
+console.log(JSON.stringify({at0,at15},null,2));
+await b.close();

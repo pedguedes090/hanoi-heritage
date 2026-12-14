@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-core';
+const b=await chromium.launch({executablePath:'C:/Users/dun/AppData/Local/Google/Chrome/Application/chrome.exe',headless:true});
+const p=await (await b.newContext({viewport:{width:1440,height:900}})).newPage();
+await p.goto(process.argv[2]||'http://localhost:5173/',{waitUntil:'networkidle'});
+await p.waitForTimeout(2500);
+const t1=await p.evaluate(()=>{const v=document.querySelector('.hero__video');return {t:v.currentTime, ready:v.readyState, paused:v.paused, src:v.currentSrc.split('/').pop(), w:v.videoWidth,h:v.videoHeight}});
+await p.waitForTimeout(1800);
+const t2=await p.evaluate(()=>document.querySelector('.hero__video').currentTime);
+console.log(JSON.stringify({...t1, advanced: +(t2-t1.t).toFixed(2)},null,2));
+await b.close();

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+lab/
+.vite/
+.DS_Store
+Thumbs.db
+
+# Original 175 MB downloads. The site ships the 7.8 MB of crops that
+# scripts/build-assets.mjs derives from these; re-run the research to restore them.
+source/raw/
+
+# Vibe local plugin cache, not project source
+.vibe/

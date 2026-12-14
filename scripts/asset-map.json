@@ -1,0 +1,172 @@
+{
+  "stills": {
+    "st-joseph-cathedral-facade": [
+      {
+        "file": "heritage-street.jpg",
+        "w": 1200,
+        "h": 1500,
+        "z": 1.14
+      }
+    ],
+    "hoan-kiem-turtle-tower-morning": [
+      {
+        "file": "journey-lake.jpg",
+        "w": 1600,
+        "h": 1000
+      }
+    ],
+    "temple-of-literature-gate": [
+      {
+        "file": "journey-temple.jpg",
+        "w": 1600,
+        "h": 1000
+      }
+    ],
+    "hanoi-rooftops-sunset-panorama": [
+      {
+        "file": "sunset.jpg",
+        "w": 1920,
+        "h": 1080
+      }
+    ],
+    "old-quarter-shophouse-street": [
+      {
+        "file": "tour-dawn.jpg",
+        "w": 1200,
+        "h": 1600
+      }
+    ],
+    "hanoi-street-vendor-night": [
+      {
+        "file": "tour-cyclo.jpg",
+        "w": 1200,
+        "h": 1600
+      }
+    ],
+    "hang-ma-street-porter": [
+      {
+        "file": "tour-craft.jpg",
+        "w": 1200,
+        "h": 1600
+      }
+    ],
+    "craft-incense-hanoi-bundles": [
+      {
+        "file": "craft-incense.jpg",
+        "w": 1600,
+        "h": 1100
+      }
+    ],
+    "craft-bat-trang-potter-hands": [
+      {
+        "file": "craft-ceramic.jpg",
+        "w": 1600,
+        "h": 1100
+      }
+    ],
+    "craft-dong-ho-woodblock": [
+      {
+        "file": "craft-dongho.jpg",
+        "w": 1600,
+        "h": 1100
+      }
+    ],
+    "craft-incense-hanoi-fans": [
+      {
+        "file": "tour-craft.jpg",
+        "w": 1200,
+        "h": 1600
+      }
+    ],
+    "pho-bo-steam-closeup": [
+      {
+        "file": "dish-pho.jpg",
+        "w": 1200,
+        "h": 1500
+      }
+    ],
+    "bun-cha-hanoi-table": [
+      {
+        "file": "dish-buncha.jpg",
+        "w": 1200,
+        "h": 1500
+      }
+    ],
+    "ca-phe-trung-cafe-giang": [
+      {
+        "file": "dish-eggcoffee.jpg",
+        "w": 1200,
+        "h": 1500
+      }
+    ],
+    "cha-ca-la-vong-table": [
+      {
+        "file": "dish-chaca.jpg",
+        "w": 1200,
+        "h": 1500
+      }
+    ],
+    "bun-rieu-with-herbs": [
+      {
+        "file": "dish-bunrieu.jpg",
+        "w": 1200,
+        "h": 1500
+      }
+    ],
+    "old-quarter-night-market": [
+      {
+        "file": "tour-food.jpg",
+        "w": 1200,
+        "h": 1600
+      }
+    ],
+    "dong-xuan-market-interior": [
+      {
+        "file": "journey-market.jpg",
+        "w": 1600,
+        "h": 1000
+      }
+    ],
+    "craft-bat-trang-rows-teapots": [
+      {
+        "file": "journey-ceramic.jpg",
+        "w": 1600,
+        "h": 1000
+      }
+    ],
+    "hanoi-cafe-interior": [
+      {
+        "file": "tour-dawn.jpg",
+        "w": 1200,
+        "h": 1600
+      }
+    ],
+    "hanoi-west-lake-tran-quoc-sunset": [
+      {
+        "file": "journey-sunset.jpg",
+        "w": 1600,
+        "h": 1000
+      }
+    ],
+    "hanoi-lantern-street-night": [
+      {
+        "file": "tour-cyclo.jpg",
+        "w": 1200,
+        "h": 1600
+      }
+    ],
+    "hanoi-west-lake-dusk-rower": [
+      {
+        "file": "sunset.jpg",
+        "w": 1920,
+        "h": 1080
+      }
+    ]
+  },
+  "videos": [
+    {
+      "slug": "hanoi-train-street-railway",
+      "file": "public/assets/hero.mp4"
+    }
+  ]
+}
