@@ -508,7 +508,6 @@ body.is-fullbleed .chapters {
   width: 100%;
   height: 108%;
   object-fit: cover;
-  will-change: transform;
 }
 .heritage__figure figcaption {
   display: flex;
@@ -591,7 +590,6 @@ body.is-fullbleed .chapters {
   height: 100%;
   object-fit: cover;
   transform: scale(1.08);
-  will-change: transform;
 }
 .dish__body {
   padding-top: 1.1rem;
@@ -896,7 +894,6 @@ body.is-fullbleed .chapters {
   width: 100%;
   height: 120%;
   object-fit: cover;
-  will-change: transform;
 }
 
 /* ============================================================
